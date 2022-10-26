@@ -1,4 +1,4 @@
-# DirectX Texture Tool (`dxtex.exe``)
+# DirectX Texture Tool (``dxtex.exe``)
 
 This repository contains source for the dxtex.exe tool that originally shipped in the legacy DirectX SDK.
 
