@@ -18,6 +18,10 @@ The tool currently lacks support for:
 * Direct3D 10 era block compression: BC4 (ATI1), BC5 (ATI2)
 * Direct3D 11 era block compression: BC6, BC7
 
+The image readers are currently using legacy D3DX9 #43 via the [NuGet]() package, so have a number of known issues.
+
+> All of these issues are being addressed by updating this tool to make use of [DirectXTex](https://github.com/microsoft/DirectXTex) instead of legacy D3DX9.
+
 # Background
 
 The ``dxtex.exe`` tool dates back to DirectX 7 SDK, and shipped up through the legacy DirectX SDK (June 2010) release.
