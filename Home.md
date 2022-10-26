@@ -1,6 +1,6 @@
-# DirectX Texture Tool (``dxtex.exe``)
+# DirectX Texture Tool
 
-This repository contains source for the dxtex.exe tool that originally shipped in the legacy DirectX SDK.
+This repository contains source for the ``dxtex.exe`` tool that originally shipped in the legacy DirectX SDK.
 
 This project has been cleaned up to build using the Windows SDK, and DOES NOT require the DirectX SDK to build. Projects for Visual Studio 2019 are provided.
 
