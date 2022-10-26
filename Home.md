@@ -10,7 +10,7 @@ This project has been cleaned up to build using the Windows SDK, and DOES NOT re
 
 # Background
 
-The ``dxtex.exe`` tool dates back to early versions of the DirectX SDK, and shipped up through the legacy DirectX SDK (June 2010) release.
+The ``dxtex.exe`` tool dates back to DirectX 7 SDK, and shipped up through the legacy DirectX SDK (June 2010) release.
 
 See [Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/directx-sdk--august-2009-)
 
