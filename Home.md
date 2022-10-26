@@ -10,7 +10,7 @@ This project has been cleaned up to build using the Windows SDK, and DOES NOT re
 
 # Known Issues
 
-This project is in development and currently represents the original state of the tool which supported all Direct3D 9 DDS formats.
+This project is in development and currently represents the original state of the tool which supported all Direct3D 9 DDS formats. The original tool makes use of the Direct3D 9 "reference" device, so on Windows 10 or Windows 11 you must have the "Graphics Tools" Windows optional feature installed.
 
 The tool currently lacks support for:
 
