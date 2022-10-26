@@ -8,6 +8,16 @@ This project has been cleaned up to build using the Windows SDK, and DOES NOT re
 * [Where is the DirectX SDK (2021 Edition)?](https://aka.ms/dxsdk)
 * [The Zombie DirectX SDK](https://aka.ms/AA4gfea)
 
+# Known Issues
+
+This project is in development and currently represents the original state of the tool which supported all Direct3D 9 DDS formats.
+
+The tool currently lacks support for:
+
+* "DX10" extension versions of DDS files which use ``DXGI_FORMAT``
+* Direct3D 10 era block compression: BC4 (ATI1), BC5 (ATI2)
+* Direct3D 11 era block compression: BC6, BC7
+
 # Background
 
 The ``dxtex.exe`` tool dates back to DirectX 7 SDK, and shipped up through the legacy DirectX SDK (June 2010) release.
